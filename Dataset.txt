@@ -1,0 +1,7 @@
+1. Download or Create dataset
+2. Data Preprocessinng
+3. Determine Dependent & Independent Variable
+4. Split dataset in training & Testing
+5. Create ML Model
+6. Train Model
+7. Predict Model
